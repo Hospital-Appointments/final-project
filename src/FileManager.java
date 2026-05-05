@@ -41,7 +41,7 @@ abstract class FileManager extends User {
         System.out.println("data not found");
 
         return -1;
-    }
+    } //لو موجود بنرجع الاندكس بتاع الصف لو مش موجود بترجع -1
 
     protected void add(String filepath, Doctor d) {
 
